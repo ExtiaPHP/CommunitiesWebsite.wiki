@@ -71,6 +71,18 @@ After performing your last code commit, update the CHANGELOG.md file with new it
 
 To know exactly the best practices for a changelog file, please read [keepachangelog.com](http://keepachangelog.com/).
 
+Now you will perform a special commit. This commit will close your feature's issue.
+
+To do this, create the following commit and push : 
+
+```shell
+git add CHANGELOG.md
+git commit -m "Close #{issue-number}: {work resume}"
+git push origin HEAD
+```
+
+**Do not close manually the feature issue !! It will be done manually when your code will be merged in master !** It gives global project visibility with the milestones roadmap and must be preserved this way. Any manually closed issue will be reopen.
+
 Then create a merge request **based on the ``develop`` branch**. Any merge request based on master will be rejected.
 
 **Do not validate your own work !** Someone else will review your code, test the developed feature, and then merge it.
