@@ -37,7 +37,11 @@ The value is between 0 and 100 and is associated to the importance the feature c
 
 This value will help to have project monitoring and give priorities as a value/complexity ratio for each US.
 
+To define the value, put it at the end of the Trello US name like this : ``{US-name} | V{value}``.
+
 One the value is defined, the product owner will move the card to the **"US prêtes"** column.
+
+The product owner will create an associated issue, with an Epic milestone if this is the first US of its Epic.
 
 Develop an User Story
 ---------------------
