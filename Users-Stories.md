@@ -67,6 +67,10 @@ Once the feature is finished, push your work to your remote feature branch :
 git push origin HEAD
 ```
 
+After performing your last code commit, update the CHANGELOG.md file with new items in the **[unreleased]** field.
+
+To know exactly the best practices for a changelog file, please read [keepachangelog.com](http://keepachangelog.com/).
+
 Then create a merge request **based on the ``develop`` branch**. Any merge request based on master will be rejected.
 
 **Do not validate your own work !** Someone else will review your code, test the developed feature, and then merge it.
