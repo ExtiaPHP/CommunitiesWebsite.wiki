@@ -1,0 +1,1 @@
+* [Trello board](https://trello.com/b/Eqkb2FVF/plateforme-de-gestion-des-communautes-metiers)
